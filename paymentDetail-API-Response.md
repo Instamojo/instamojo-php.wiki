@@ -2,7 +2,7 @@ Instamojo Documentation does not specify the response we get from the paymentDet
 
 Here's a vardump of the response.
 
-array(24) {
+`array(24) {
   ["payment_id"] => string(20) "MOJO5815000CXXXXX279"
   ["quantity"] => int(1)
   ["status"] => string(6) "Credit"
@@ -41,4 +41,4 @@ array(24) {
   ["affiliate_id"] => NULL
   ["affiliate_commission"] => string(4) "0.00"
   ["created_at"] => string(24) "2015-08-15T16:33:08.974Z"
-}
+}`
