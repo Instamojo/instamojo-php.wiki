@@ -1,8 +1,9 @@
-Instamojo Documentation does not specify the response we get from the paymentDetail([PAYMENT_ID]) API call.
+Instamojo Documentation does not specify the response we get from the `paymentDetail([PAYMENT_ID])` API call.
 
 Here's a vardump of the response.
 
-`array(24) {
+```
+array(24) {
   ["payment_id"] => string(20) "MOJO5815000CXXXXX279"
   ["quantity"] => int(1)
   ["status"] => string(6) "Credit"
@@ -41,4 +42,5 @@ Here's a vardump of the response.
   ["affiliate_id"] => NULL
   ["affiliate_commission"] => string(4) "0.00"
   ["created_at"] => string(24) "2015-08-15T16:33:08.974Z"
-}`
+}
+```
